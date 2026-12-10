@@ -1,0 +1,15 @@
+# Private / unused source images (real photo and cutouts made from it)
+assets/raed-original.jpg
+assets/raed-cutout.png
+assets/raed-cutout.webp
+assets/raed-mono.webp
+assets/raed-avatar.webp
+# Large originals (the site uses the compressed .webp versions)
+assets/avatar-cartoon.png
+assets/video-start-frame.png
+# Local tooling
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
